@@ -1,0 +1,19 @@
+{
+    "PERGAMINO_SCALE": 0.95,
+    "OFFSET_X_RATIO": 0.3,
+    "OFFSET_Y_RATIO": 0.42,
+    "TEXT_WIDTH_CHARS": 60,
+    "FONT_SIZE": 21,
+    "FONT_NAME": "Flavors-Regular.ttf",
+    "PERGAMINO_OFFSET_X": 0,
+    "PERGAMINO_OFFSET_Y": 0,
+    "PERGAMINO_ALPHA": 220,
+    "TEXT_SHADOW_OFFSET_X": 1,
+    "TEXT_SHADOW_OFFSET_Y": 0,
+    "TEXT_SHADOW_COLOR": [
+        0,
+        0,
+        0,
+        100
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "VELA_SCALE": 0.5,
+    "QUIETA_SCALE": 1.0,
+    "DOS_SCALE": 1.5,
+    "QUIETA_OFFSET_X": 6,
+    "QUIETA_OFFSET_Y": -150,
+    "DOS_OFFSET_X": 6,
+    "DOS_OFFSET_Y": -97
+}

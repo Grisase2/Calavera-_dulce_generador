@@ -1,0 +1,8 @@
+{
+    "PERGAMINO_SCALE": 1.0,
+    "OFFSET_X_RATIO": 0.28,
+    "OFFSET_Y_RATIO": 0.41,
+    "TEXT_WIDTH_CHARS": 60,
+    "FONT_SIZE": 25,
+    "FONT_NAME": "Flavors-Regular.ttf"
+}

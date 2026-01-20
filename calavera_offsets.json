@@ -1,0 +1,13 @@
+{
+  "eye_sep_factor": 0.15,
+  "eye_y_factor": -0.04,
+  "eye_x_offset_R": 18.0,
+  "eye_x_offset_L": 4.0,
+  "eye_y_offset_R": -5.0,
+  "eye_y_offset_L": -3.0,
+  "nose_x_offset": 7.0,
+  "nose_y_offset": 17.0,
+  "mouth_x_offset": 8.0,
+  "mouth_y_factor": 0.01,
+  "scale_modifier": 0.15
+}
